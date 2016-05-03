@@ -1,1 +1,1 @@
-Welcome to the android_examples wiki!
+Welcome to the Android Examples wiki
