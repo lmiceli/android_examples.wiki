@@ -1,1 +1,2 @@
-Create folder like structure
+* Create folder like structure
+* MVP create my own guidelines
