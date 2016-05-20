@@ -1,3 +1,5 @@
+Distributes remaining space among siblings according to assigned weight.
+
 3 things to remember:
 
 * set the android:layout_width of the children to "0dp"
