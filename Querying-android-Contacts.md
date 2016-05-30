@@ -39,17 +39,17 @@ full call:
 
 ```java
 Cursor c = getActivity().getContentResolver()
-                        .query(ContactsContract.Contacts.CONTENT_URI,
-                                queryFields, selection, selectionArgs, null);
-                try {
-                    if (c.getCount() > 0) {
-                        c.moveToFirst();
-                        suspect = c.getString(0);
-                    }
+        .query(ContactsContract.Contacts.CONTENT_URI,
+                queryFields, selection, selectionArgs, null);
+try {
+    if (c.getCount() > 0) {
+        c.moveToFirst();
+        suspect = c.getString(0);
+    }
 
-                } finally {
-                    c.close();
-                }
+} finally {
+    c.close();
+}
 ```
 
 
