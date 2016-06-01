@@ -13,7 +13,7 @@ Useful to avoid loading expensive data and to allow uninterrumpted execution (so
 ```
 
 The retained state is only entered into when two conditions are met:
-• setRetainInstance(true) has been called on the fragment.
-• The hosting activity is being destroyed for a configuration change (typically rotation).
+* setRetainInstance(true) has been called on the fragment.
+* The hosting activity is being destroyed for a configuration change (typically rotation).
 A fragment is only in the retained state for an extremely brief interval – the time between being
 detached from the old activity and being reattached to the new activity that is immediately created.
