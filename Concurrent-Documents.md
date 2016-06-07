@@ -1,0 +1,13 @@
+Since Lollipop, the implicit intent chooser creates a separate task for SEND actions.
+
+Similarly you can have concurrent documents explicitly for your app by either
+adding the Intent.FLAG_ACTIVITY_NEW_DOCUMENT flag to an intent before calling  startActivity(…)
+or by setting the  documentLaunchMode on the activity in the manifest like so:
+
+```xml
+<activity
+android:name=".CrimePagerActivity"
+android:label="@string/app_name"
+android:parentActivityName=".CrimeListActivity"
+android:documentLaunchMode="intoExisting" />
+```
