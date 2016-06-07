@@ -12,3 +12,7 @@ or by setting the  documentLaunchMode on the activity in the manifest like so:
   android:documentLaunchMode="intoExisting" 
 />
 ```
+
+This way you end up having one task per document.
+To have more than one task per document also add the flag ```Intent.FLAG_ACTIVITY_NEW_DOCUMENT```
+
