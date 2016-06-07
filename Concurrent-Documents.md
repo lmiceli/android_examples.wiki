@@ -6,8 +6,9 @@ or by setting the  documentLaunchMode on the activity in the manifest like so:
 
 ```xml
 <activity
-android:name=".CrimePagerActivity"
-android:label="@string/app_name"
-android:parentActivityName=".CrimeListActivity"
-android:documentLaunchMode="intoExisting" />
+  android:name=".CrimePagerActivity"
+  android:label="@string/app_name"
+  android:parentActivityName=".CrimeListActivity"
+  android:documentLaunchMode="intoExisting" 
+/>
 ```
