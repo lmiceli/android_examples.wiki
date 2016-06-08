@@ -1,1 +1,0 @@
-Here will be samples on how to do network in android apps
