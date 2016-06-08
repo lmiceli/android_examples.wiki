@@ -13,11 +13,8 @@ public class ExampleUnitTest {
 
     @Test
     public void addition_isCorrect() throws Exception {
-
         File file = getFileFromPath(this, "one-journey.html");
         Assert.assertTrue(file != null);
-
-
     }
 }
 ```
