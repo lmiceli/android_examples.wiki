@@ -1,4 +1,4 @@
 ## **Subjects**:
 
-[**Network**](https://github.com/lmiceli/android_networking/wiki)
-* [**HttpURLConnection sample**](https://github.com/lmiceli/android_networking/wiki/HttpURLConnection-sample)
+[**Network**](https://github.com/lmiceli/android_examples/wiki/Network-Home)
+* [**HttpURLConnection sample**](https://github.com/lmiceli/android_examples/wiki/HttpURLConnection-sample)
