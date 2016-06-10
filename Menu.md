@@ -24,8 +24,7 @@ public void onCreateOptionsMenu(Menu menu, MenuInflater inflater) {
 public boolean onOptionsItemSelected(MenuItem item) {
   switch (item.getItemId()) {
     case R.id.menu_item_1:
-      Intent intent = NewActivity
-          .newIntent(getActivity(), "optional data");
+      Intent intent = NewActivity.newIntent(getActivity());
       startActivity(intent);
       return true;
     default:
