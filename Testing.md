@@ -1,3 +1,6 @@
+To start: (this to new wiki page)
+https://developer.android.com/training/testing/start/index.html#config-instrumented-tests
+
 # Unit Testing
 
 ###### TestCase 
