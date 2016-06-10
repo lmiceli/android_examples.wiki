@@ -1,3 +1,14 @@
+THIS IS NOT GETTING THE ENCODING WELL IN SOME CASES:
+
+on post i had to add charset manually:
+
+BufferedReader in = new BufferedReader(
+                new InputStreamReader(con.getInputStream(), "ISO-8859-1"));
+        String inputLine;
+        StringBuffer response = new StringBuffer();
+
+but this should have come from response, looking into it.
+
 ###Get 
 ```java
 private void sendGet() throws Exception {
