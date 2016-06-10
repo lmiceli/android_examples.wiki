@@ -1,3 +1,1 @@
-1) 
-
-https://developer.android.com/training/basics/data-storage/shared-preferences.html
+1) If you have a relatively small collection of key-values that you'd like to save, you should use the SharedPreferences APIs. [docs](https://developer.android.com/training/basics/data-storage/shared-preferences.html)
