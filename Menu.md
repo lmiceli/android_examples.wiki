@@ -19,4 +19,17 @@ public void onCreateOptionsMenu(Menu menu, MenuInflater inflater) {
   super.onCreateOptionsMenu(menu, inflater);
   inflater.inflate(R.menu.app_menu, menu);
 }
+
+@Override
+public boolean onOptionsItemSelected(MenuItem item) {
+  switch (item.getItemId()) {
+    case R.id.menu_item_1:
+      Intent intent = NewActivity
+          .newIntent(getActivity(), "optional data");
+      startActivity(intent);
+      return true;
+    default:
+      return super.onOptionsItemSelected(item);
+  }
+}
 ```
