@@ -8,3 +8,19 @@ Change the  Resource type to  Menu , name the menu resource  fragment_crime_list
 Android Studio will generate  res/menu/fragment_crime_list.xml (Figure 13.4).
 
 (pg 239 BNR)
+
+_on the activity/fragment that gets the menu:
+
+```java
+@Override
+public void onCreate(Bundle savedInstanceState) {
+  super.onCreate(savedInstanceState);
+  setHasOptionsMenu(true);
+}
+
+@Override
+public void onCreateOptionsMenu(Menu menu, MenuInflater inflater) {
+  super.onCreateOptionsMenu(menu, inflater);
+  inflater.inflate(R.menu.fragment_crime_list, menu);
+}
+```
