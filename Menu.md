@@ -9,7 +9,7 @@ Android Studio will generate  res/menu/fragment_crime_list.xml (Figure 13.4).
 
 (pg 239 BNR)
 
-_on the activity/fragment that gets the menu:
+###on the activity/fragment that gets the menu:
 
 ```java
 @Override
