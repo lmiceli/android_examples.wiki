@@ -1,14 +1,3 @@
-THIS IS NOT GETTING THE ENCODING WELL IN SOME CASES:
-
-on post i had to add charset manually:
-
-BufferedReader in = new BufferedReader(
-                new InputStreamReader(con.getInputStream(), "ISO-8859-1"));
-        String inputLine;
-        StringBuffer response = new StringBuffer();
-
-but this should have come from response, looking into it.
-
 ###Get 
 ```java
 private void sendGet() throws Exception {
@@ -140,7 +129,7 @@ public class HttpConnector {
         System.out.println("Response Code : " + responseCode);
 
         BufferedReader in = new BufferedReader(
-                new InputStreamReader(con.getInputStream()));
+                new InputStreamReader(con.getInputStream(), getConnectionCharset(con)));
         String inputLine;
         StringBuffer response = new StringBuffer();
 
@@ -181,7 +170,7 @@ public class HttpConnector {
         System.out.println("Response Code : " + responseCode);
 
         BufferedReader in = new BufferedReader(
-                new InputStreamReader(con.getInputStream()));
+                new InputStreamReader(con.getInputStream(), getConnectionCharset(con)));
         String inputLine;
         StringBuffer response = new StringBuffer();
 
@@ -196,5 +185,22 @@ public class HttpConnector {
     }
 
 }
+
+public String getConnectionCharset(HttpURLConnection con) {
+
+        String contentType = con.getContentType();
+
+        if (contentType != null) {
+            String[] segments = contentType.split("charset=");
+            String charset = segments[segments.length - 1];
+            if (Charset.isSupported(charset)) {
+                return charset;
+            }
+
+        }
+
+        return DEFAULT_CHARSET;
+    }
+
 
 ```
