@@ -1,3 +1,6 @@
+###NOTE:
+careful with charsets, check the utility method I have made at the bottom.
+
 ###Get 
 ```java
 private void sendGet() throws Exception {
@@ -18,7 +21,7 @@ private void sendGet() throws Exception {
 	System.out.println("Response Code : " + responseCode);
 
 	BufferedReader in = new BufferedReader(
-			new InputStreamReader(con.getInputStream()));
+			new InputStreamReader(con.getInputStream(), getConnectionCharset(con)));
 	String inputLine;
 	StringBuffer response = new StringBuffer();
 
@@ -62,7 +65,7 @@ private void sendPost() throws Exception {
 	System.out.println("Response Code : " + responseCode);
 
 	BufferedReader in = new BufferedReader(
-			new InputStreamReader(con.getInputStream()));
+			new InputStreamReader(con.getInputStream(), getConnectionCharset(con)));
 	String inputLine;
 	StringBuffer response = new StringBuffer();
 
