@@ -1,1 +1,0 @@
-Use data and graphic from bignerdranch
